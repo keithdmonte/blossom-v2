@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blossom · dressed in bloom</title>
+<meta name="description" content="Blossom, a women's boutique in Vasai West. Dresses, kurtas & sets, sarees and accessories, new arrivals every week. Message us on WhatsApp.">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        ivory: '#faf9f7',
+        ink: '#2a2226',
+        night: '#33232b',
+        brand: '#8a4f5d',
+        tint: '#f4e3e2',
+        muted: '#7a6e73',
+        faint: '#a39aa0',
+        line: '#eae2e0',
+        slatedim: '#c2abb2',
+        champagne: '#c9a86a',
+        butter: '#f2e8d2',
+        blush: '#f4e3e2',
+        rose: '#d8a7ac',
+        sage: '#e8eee3',
+        sagedeep: '#7e9678',
+        wa: '#25D366'
+      },
+      fontFamily: {
+        display: ['Fraunces', 'Georgia', 'serif'],
+        sans: ['"DM Sans"', 'system-ui', 'sans-serif']
+      }
+    }
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..600,0..100&amp;family=DM+Sans:opsz,wght@9..40,400..600&amp;display=swap">
+<style>
+body{margin:0;background:#faf9f7;color:#2a2226;font-family:"DM Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8a4f5d;text-decoration:none}a:hover{color:#6e3b47;text-decoration:underline}
+.f-soft{font-family:Fraunces,Georgia,serif;font-variation-settings:"SOFT" 100,"opsz" 144;letter-spacing:-0.025em}
+.noscroll::-webkit-scrollbar{display:none}.noscroll{scrollbar-width:none}
+
+/* Image slots: drop an <img src="…" alt="…"> inside any .img-slot to replace the placeholder */
+.img-slot{position:absolute;inset:0;border-radius:12px;overflow:hidden;background:linear-gradient(160deg,#f1ebe6,#e9e0da);border:1px dashed #cdbfb9;display:flex;align-items:center;justify-content:center;text-align:center;padding:1.25rem}
+.img-slot .img-slot-hint{font-size:12px;line-height:1.5;color:#8d8086}
+.img-slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.72) sepia(.14) brightness(1.04) contrast(.94)}
+.img-slot:has(img){border:0;background:none}
+.img-slot:has(img) .img-slot-hint{display:none}
+/* warm blush grade + soft vignette so every photo sits in the page's palette */
+.img-slot:has(img)::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(165deg,rgba(216,167,172,.28),rgba(242,232,210,.18) 55%,rgba(51,35,43,.30)),radial-gradient(120% 120% at 50% 40%,transparent 60%,rgba(51,35,43,.22));mix-blend-mode:soft-light}
+.img-slot:has(img)::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:rgba(244,227,226,.10)}
+</style>
+</head>
+<body>
+
+<div class="min-h-screen bg-ivory text-ink antialiased overflow-x-clip" style="font-family:'DM Sans',system-ui,sans-serif">
+
+  <!-- ============ HERO: full-bleed night band ============ -->
+  <section class="bg-night text-ivory relative">
+    <header class="flex items-center justify-between px-6 pt-6 max-w-3xl mx-auto">
+      <span class="f-soft text-[21px] font-semibold" style="color:#faf9f7">Blossom<span class="text-champagne">.</span></span>
+      <nav class="flex items-center gap-2">
+        <a href="shop.html" class="inline-flex items-center min-h-[44px] px-4 rounded-full text-[13px] font-medium text-slatedim transition-all duration-150 hover:text-ivory" style="text-decoration:none">Shop</a>
+        <a data-wa href="#" target="_blank" rel="noopener" class="inline-flex items-center min-h-[44px] px-4 rounded-full border text-[13px] font-medium text-slatedim transition-all duration-150 hover:text-ivory" style="border-color:#4d3a42;text-decoration:none">WhatsApp →</a>
+      </nav>
+    </header>
+
+    <div class="px-6 pt-14 max-w-3xl mx-auto">
+      <p class="text-[12px] font-semibold uppercase text-champagne" style="letter-spacing:0.22em">Chulna · Vasai West · women's boutique</p>
+      <h1 class="f-soft font-semibold mt-6 leading-[0.9] text-[clamp(4.6rem,21vw,10rem)]" style="color:#faf9f7">Blossom<span class="text-champagne">.</span></h1>
+      <p class="f-soft italic font-light text-rose text-[clamp(1.5rem,7vw,2.4rem)] mt-6 leading-snug">dressed in bloom</p>
+      <p class="mt-7 text-[15px] leading-relaxed text-slatedim max-w-xs">A small boutique of thoughtfully chosen pieces, with new arrivals every week.</p>
+
+      <div class="mt-9 flex flex-col gap-3 max-w-sm relative z-10">
+        <a data-wa href="#" target="_blank" rel="noopener" class="flex items-center justify-center gap-2.5 h-[52px] rounded-lg bg-ivory text-ink text-[15px] font-semibold transition-all duration-150 hover:-translate-y-px hover:shadow-lg active:scale-[0.97] active:translate-y-0" style="text-decoration:none;color:#2a2226">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 14.1c-.2.7-1.3 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-2.9-1.3-4.8-4.2-5-4.4-.1-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .7.5.2.6.8 2 .9 2.2.1.2.1.4 0 .6-.1.2-.2.4-.4.6l-.5.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.1.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.3.7-.2.3.1 1.9.9 2.2 1 .3.2.5.3.6.4.1.2.1.7-.1 1.3Z"/></svg>
+          Message us on WhatsApp
+        </a>
+        <a href="#collection" class="flex items-center justify-center h-[48px] rounded-lg border text-[14px] font-medium text-slatedim transition-all duration-150 hover:text-ivory hover:-translate-y-px active:scale-[0.97]" style="border-color:#4d3a42;text-decoration:none">See the collection ↓</a>
+      </div>
+    </div>
+
+    <!-- hero image breaks out of the band -->
+    <div class="px-6 max-w-3xl mx-auto relative" style="margin-top:56px;margin-bottom:-140px">
+      <div class="absolute rounded-xl bg-butter" style="inset:12px -12px -12px 12px"></div>
+      <div class="relative w-full" style="aspect-ratio:3/4">
+        <div class="img-slot">
+          <img src="images/hero.jpg" alt="Soft-toned blouses and knits hanging on a wooden rail">
+          <span class="img-slot-hint">Hero photo: a favourite outfit on a rail or mannequin, soft natural light</span>
+        </div>
+      </div>
+    </div>
+    <div class="h-[180px]"></div>
+  </section>
+  <div class="h-[160px] bg-ivory"></div>
+
+  <!-- ============ COLLECTION: editorial numbered rows ============ -->
+  <section id="collection" class="px-6 pt-2 pb-16 max-w-3xl mx-auto">
+    <div class="flex items-end justify-between">
+      <div>
+        <p class="text-[12px] font-semibold uppercase text-champagne" style="letter-spacing:0.22em">The collection</p>
+        <h2 class="f-soft text-[clamp(2.4rem,10vw,3.6rem)] font-semibold leading-none mt-3">What we<br><span class="italic font-light text-brand">carry</span></h2>
+      </div>
+      <p class="f-soft text-[64px] font-light leading-none text-line select-none" aria-hidden="true">04</p>
+    </div>
+    <p class="text-[14px] text-muted mt-4 mb-12 max-w-xs">Ask about any piece on WhatsApp, we'll send photos, sizes and prices.</p>
+
+    <div class="flex flex-col gap-14">
+
+      <!-- 01 -->
+      <a data-wa href="#" target="_blank" rel="noopener" class="group grid grid-cols-5 gap-4 items-end transition-transform duration-200 hover:-translate-y-0.5" style="text-decoration:none;color:#2a2226">
+        <div class="relative col-span-3" style="aspect-ratio:3/4">
+          <div class="absolute inset-0 rounded-xl bg-blush" style="transform:translate(10px,10px)"></div>
+          <div class="img-slot"><img src="images/cat-dresses.jpg" alt="Dresses on wooden hangers in the boutique"><span class="img-slot-hint">Category photo: one strong piece on a hanger</span></div>
+        </div>
+        <div class="col-span-2 pb-1">
+          <p class="f-soft text-[15px] font-light text-faint">01</p>
+          <p class="f-soft text-[clamp(1.5rem,7vw,2.2rem)] font-semibold leading-[1.05] mt-1">Dresses</p>
+          <p class="text-[13px] text-muted mt-2">Casual to occasion, ₹899 onwards</p>
+          <span class="inline-flex items-center justify-center w-9 h-9 mt-4 rounded-full bg-blush text-brand text-[15px] transition-all duration-200 group-hover:bg-brand group-hover:text-ivory group-hover:translate-x-0.5">→</span>
+        </div>
+      </a>
+
+      <!-- 02 -->
+      <a data-wa href="#" target="_blank" rel="noopener" class="group grid grid-cols-5 gap-4 items-end transition-transform duration-200 hover:-translate-y-0.5" style="text-decoration:none;color:#2a2226">
+        <div class="relative col-span-3 order-2" style="aspect-ratio:3/4">
+          <div class="absolute inset-0 rounded-xl bg-sage" style="transform:translate(-10px,10px)"></div>
+          <div class="img-slot"><img src="images/cat-sets.jpg" alt="Light tops and sets on a hanging rail"><span class="img-slot-hint">Category photo: flat lay or rail detail</span></div>
+        </div>
+        <div class="col-span-2 order-1 pb-1">
+          <p class="f-soft text-[15px] font-light text-faint">02</p>
+          <p class="f-soft text-[clamp(1.5rem,7vw,2.2rem)] font-semibold leading-[1.05] mt-1">Tops &amp; kurtas</p>
+          <p class="text-[13px] text-muted mt-2">Everyday cotton to festive sets</p>
+          <span class="inline-flex items-center justify-center w-9 h-9 mt-4 rounded-full bg-blush text-brand text-[15px] transition-all duration-200 group-hover:bg-brand group-hover:text-ivory group-hover:translate-x-0.5">→</span>
+        </div>
+      </a>
+
+      <!-- 03 -->
+      <a data-wa href="#" target="_blank" rel="noopener" class="group grid grid-cols-5 gap-4 items-end transition-transform duration-200 hover:-translate-y-0.5" style="text-decoration:none;color:#2a2226">
+        <div class="relative col-span-3" style="aspect-ratio:3/4">
+          <div class="absolute inset-0 rounded-xl bg-blush" style="transform:translate(10px,10px)"></div>
+          <div class="img-slot"><img src="images/cat-saree.jpg" alt="Deep purple saree with gold border"><span class="img-slot-hint">Category photo: fabric close-up</span></div>
+        </div>
+        <div class="col-span-2 pb-1">
+          <p class="f-soft text-[15px] font-light text-faint">03</p>
+          <p class="f-soft text-[clamp(1.5rem,7vw,2.2rem)] font-semibold leading-[1.05] mt-1">Sarees</p>
+          <p class="text-[13px] text-muted mt-2">Ready-to-wear &amp; occasion picks</p>
+          <span class="inline-flex items-center justify-center w-9 h-9 mt-4 rounded-full bg-blush text-brand text-[15px] transition-all duration-200 group-hover:bg-brand group-hover:text-ivory group-hover:translate-x-0.5">→</span>
+        </div>
+      </a>
+
+      <!-- 04 -->
+      <a data-wa href="#" target="_blank" rel="noopener" class="group grid grid-cols-5 gap-4 items-end transition-transform duration-200 hover:-translate-y-0.5" style="text-decoration:none;color:#2a2226">
+        <div class="relative col-span-3 order-2" style="aspect-ratio:3/4">
+          <div class="absolute inset-0 rounded-xl bg-butter" style="transform:translate(-10px,10px)"></div>
+          <div class="img-slot"><img src="images/cat-accessories.jpg" alt="Pearl necklace in a gift box"><span class="img-slot-hint">Category photo: jewellery / bags detail</span></div>
+        </div>
+        <div class="col-span-2 order-1 pb-1">
+          <p class="f-soft text-[15px] font-light text-faint">04</p>
+          <p class="f-soft text-[clamp(1.5rem,7vw,2.2rem)] font-semibold leading-[1.05] mt-1">Accessories</p>
+          <p class="text-[13px] text-muted mt-2">Jewellery, bags &amp; little extras</p>
+          <span class="inline-flex items-center justify-center w-9 h-9 mt-4 rounded-full bg-blush text-brand text-[15px] transition-all duration-200 group-hover:bg-brand group-hover:text-ivory group-hover:translate-x-0.5">→</span>
+        </div>
+      </a>
+
+    </div>
+
+    <a href="shop.html" class="mt-14 flex items-center justify-center h-[52px] rounded-lg border border-line text-[14px] font-medium text-brand transition-all duration-150 hover:-translate-y-px hover:shadow-md active:scale-[0.97]" style="text-decoration:none">Shop all products, with prices →</a>
+  </section>
+
+  <!-- interlude -->
+  <div class="bg-blush py-12 px-6">
+    <p class="f-soft italic font-light text-center text-[clamp(1.4rem,6vw,2rem)] leading-snug text-brand max-w-md mx-auto">"They always keep something aside for me. Half my wardrobe is from here."</p>
+    <p class="text-center text-[12px] font-semibold uppercase text-faint mt-4" style="letter-spacing:0.18em">A Blossom regular</p>
+  </div>
+
+  <!-- ============ LOOKBOOK: dedicated night band, uniform product cards ============ -->
+  <section id="lookbook" class="bg-night text-ivory py-16">
+    <div class="px-6 max-w-3xl mx-auto flex items-end justify-between">
+      <div>
+        <p class="text-[12px] font-semibold uppercase text-champagne" style="letter-spacing:0.22em">Lookbook</p>
+        <h2 class="f-soft text-[clamp(2.4rem,10vw,3.6rem)] font-semibold leading-none mt-3" style="color:#faf9f7">In store<br><span class="italic font-light text-rose">this week</span></h2>
+      </div>
+      <p class="text-[13px] text-slatedim pb-1 whitespace-nowrap" style="letter-spacing:0.14em">swipe →</p>
+    </div>
+    <p class="f-soft italic font-light px-6 max-w-3xl mx-auto text-[17px] text-rose mt-4 mb-10">Fresh from the rail: new arrivals, details, and things we love this week.</p>
+
+    <div class="noscroll flex gap-5 overflow-x-auto px-6 pb-6 items-start" style="scroll-snap-type:x mandatory">
+
+      <div class="flex-none w-[280px]" style="scroll-snap-align:start">
+        <div class="relative w-full" style="aspect-ratio:3/4">
+          <div class="img-slot"><img src="images/look-rose-sweat.jpg" alt="Rose pink sweatshirt with 'Et la vie est imagination' print"><span class="img-slot-hint">Lookbook 1: outfit on a customer or mannequin</span></div>
+        </div>
+        <div class="flex items-baseline justify-between gap-4 mt-3 pt-3 border-t" style="border-color:#4d3a42">
+          <p class="text-[11px] font-semibold uppercase text-slatedim" style="letter-spacing:0.14em">Rose "Et la vie" sweat</p>
+          <p class="f-soft italic text-[15px] text-champagne">01</p>
+        </div>
+      </div>
+
+      <div class="flex-none w-[280px]" style="scroll-snap-align:start">
+        <div class="relative w-full" style="aspect-ratio:3/4">
+          <div class="img-slot"><img src="images/look-bow-graphic.jpg" alt="Black sweatshirt with hand-painted girl and yellow bow graphic"><span class="img-slot-hint">Lookbook 2: detail shot: embroidery, buttons</span></div>
+        </div>
+        <div class="flex items-baseline justify-between gap-4 mt-3 pt-3 border-t" style="border-color:#4d3a42">
+          <p class="text-[11px] font-semibold uppercase text-slatedim" style="letter-spacing:0.14em">Painted bow-girl crew</p>
+          <p class="f-soft italic text-[15px] text-champagne">02</p>
+        </div>
+      </div>
+
+      <div class="flex-none w-[280px]" style="scroll-snap-align:start">
+        <div class="relative w-full" style="aspect-ratio:3/4">
+          <div class="img-slot"><img src="images/look-colorblock.jpg" alt="Colour-block sweatshirt in black, blue and purple with beaded detail"><span class="img-slot-hint">Lookbook 3: the shop interior</span></div>
+        </div>
+        <div class="flex items-baseline justify-between gap-4 mt-3 pt-3 border-t" style="border-color:#4d3a42">
+          <p class="text-[11px] font-semibold uppercase text-slatedim" style="letter-spacing:0.14em">Colour-block sweat</p>
+          <p class="f-soft italic text-[15px] text-champagne">03</p>
+        </div>
+      </div>
+
+      <div class="flex-none w-[280px]" style="scroll-snap-align:start">
+        <div class="relative w-full" style="aspect-ratio:3/4">
+          <div class="img-slot"><img src="images/look-grey-crew.jpg" alt="Grey crew-neck sweatshirt with deer print"><span class="img-slot-hint">Lookbook 4: styled pairing on a table</span></div>
+        </div>
+        <div class="flex items-baseline justify-between gap-4 mt-3 pt-3 border-t" style="border-color:#4d3a42">
+          <p class="text-[11px] font-semibold uppercase text-slatedim" style="letter-spacing:0.14em">Everyday grey crew</p>
+          <p class="f-soft italic text-[15px] text-champagne">04</p>
+        </div>
+      </div>
+
+      <div class="flex-none w-[280px]" style="scroll-snap-align:start">
+        <div class="relative w-full" style="aspect-ratio:3/4">
+          <div class="img-slot"><img src="images/look-handbag.jpg" alt="Cream handbag with gold clasp"><span class="img-slot-hint">Lookbook 5: anything you love this week</span></div>
+        </div>
+        <div class="flex items-baseline justify-between gap-4 mt-3 pt-3 border-t" style="border-color:#4d3a42">
+          <p class="text-[11px] font-semibold uppercase text-slatedim" style="letter-spacing:0.14em">New-season bags</p>
+          <p class="f-soft italic text-[15px] text-champagne">05</p>
+        </div>
+      </div>
+
+      <a data-wa href="#" target="_blank" rel="noopener" class="flex-none w-[280px] rounded-xl bg-blush text-ink flex flex-col justify-between p-6 transition-all duration-200 hover:-translate-y-1" style="aspect-ratio:3/4;scroll-snap-align:start;text-decoration:none;color:#2a2226">
+        <p class="f-soft text-[26px] font-semibold leading-tight">Like<br>something<br><span class="italic font-light text-brand">you see?</span></p>
+        <div><p class="text-[13px] text-muted mb-4">Send us a screenshot, we'll hold it for you.</p><span class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-brand text-ivory" style="color:#faf9f7">→</span></div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ============ VISIT: night band, floating ivory card ============ -->
+  <section class="bg-night text-ivory border-t" style="border-color:#4d3a42">
+    <div class="px-6 py-16 max-w-3xl mx-auto">
+      <p class="text-[12px] font-semibold uppercase text-champagne" style="letter-spacing:0.22em">Visit us</p>
+      <h2 class="f-soft text-[clamp(2.6rem,11vw,4rem)] font-semibold leading-[0.95] mt-4" style="color:#faf9f7">Come say<br><span class="italic font-light text-rose">hello.</span></h2>
+
+      <div class="mt-10 rounded-xl bg-ivory text-ink p-6 shadow-lg" style="box-shadow:0 8px 30px rgb(0 0 0/.35)">
+        <div class="grid gap-8 sm:grid-cols-2">
+          <div>
+            <p class="text-[12px] font-semibold uppercase text-champagne mb-3" style="letter-spacing:0.1em">Address</p>
+            <p class="f-soft text-[19px] font-semibold leading-snug">Antonette Joe Villa</p>
+            <p class="text-[14px] text-muted leading-relaxed mt-1">Chulna Road, Vasai West<br>Maharashtra</p>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Antonette+Joe+Villa,+Chulna+Rd,+Vasai+West" target="_blank" rel="noopener" class="inline-flex items-center min-h-[44px] text-[14px] font-medium" style="text-decoration:none">Get directions →</a>
+          </div>
+          <div>
+            <p class="text-[12px] font-semibold uppercase text-champagne mb-3" style="letter-spacing:0.1em">Hours</p>
+            <div class="flex flex-col gap-2.5 text-[14px]" style="font-variant-numeric:tabular-nums">
+              <div class="flex justify-between gap-6 border-b border-line pb-2.5"><span class="text-muted">Mon – Sat</span><span class="font-medium">10:30 – 20:30</span></div>
+              <div class="flex justify-between gap-6"><span class="text-muted">Sunday</span><span class="font-medium">11:00 – 19:00</span></div>
+            </div>
+          </div>
+        </div>
+        <a data-wa href="#" target="_blank" rel="noopener" class="mt-8 flex items-center justify-center gap-2.5 h-[52px] rounded-lg bg-brand text-ivory text-[15px] font-semibold transition-all duration-150 hover:-translate-y-px hover:shadow-md active:scale-[0.97] active:translate-y-0" style="text-decoration:none;color:#faf9f7">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 14.1c-.2.7-1.3 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-2.9-1.3-4.8-4.2-5-4.4-.1-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .7.5.2.6.8 2 .9 2.2.1.2.1.4 0 .6-.1.2-.2.4-.4.6l-.5.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.1.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.3.7-.2.3.1 1.9.9 2.2 1 .3.2.5.3.6.4.1.2.1.7-.1 1.3Z"/></svg>
+          Chat with us on WhatsApp
+        </a>
+        <p class="mt-3 text-center text-[12.5px] text-faint">We reply during store hours, usually within a few minutes.</p>
+      </div>
+    </div>
+
+    <div class="border-t px-6 py-6" style="border-color:#4d3a42">
+      <div class="max-w-3xl mx-auto flex items-center justify-between text-[12.5px] text-slatedim">
+        <span class="f-soft text-[17px] font-semibold" style="color:#faf9f7">Blossom<span class="text-champagne">.</span></span>
+        <span class="flex items-center gap-5">
+          <a href="shop.html" class="text-slatedim hover:text-ivory" style="text-decoration:none">Shop</a>
+          <a href="https://instagram.com/blossom_vasai" target="_blank" rel="noopener" class="text-champagne hover:underline" style="text-decoration:none">@blossom_vasai</a>
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- floating WhatsApp -->
+  <a data-wa id="wa-fab" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-50 flex items-center justify-center w-14 h-14 rounded-full bg-wa text-white shadow-lg transition-all duration-150 hover:-translate-y-px hover:shadow-xl active:scale-[0.95]" style="color:#fff">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 14.1c-.2.7-1.3 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-2.9-1.3-4.8-4.2-5-4.4-.1-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .7.5.2.6.8 2 .9 2.2.1.2.1.4 0 .6-.1.2-.2.4-.4.6l-.5.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.1.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.3.7-.2.3.1 1.9.9 2.2 1 .3.2.5.3.6.4.1.2.1.7-.1 1.3Z"/></svg>
+  </a>
+
+</div>
+
+<script>
+/* ===== Edit these three values: everything else updates automatically ===== */
+const WHATSAPP_NUMBER = '918975783924'; // country code + number, digits only
+const WHATSAPP_MESSAGE = 'Hi Blossom! I saw your page and wanted to ask about…';
+const SHOW_FLOATING_BUTTON = true;
+/* ========================================================================== */
+
+const waLink = 'https://wa.me/' + WHATSAPP_NUMBER.replace(/[^\d]/g, '') +
+  '?text=' + encodeURIComponent(WHATSAPP_MESSAGE);
+document.querySelectorAll('a[data-wa]').forEach(a => { a.href = waLink; });
+if (!SHOW_FLOATING_BUTTON) document.getElementById('wa-fab').remove();
+</script>
+</body>
+</html>

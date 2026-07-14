@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop · Blossom</title>
+<meta name="description" content="Shop Blossom: everything in store right now with prices. Message us on WhatsApp to reserve a piece.">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        ivory: '#faf9f7',
+        ink: '#2a2226',
+        night: '#33232b',
+        brand: '#8a4f5d',
+        tint: '#f4e3e2',
+        muted: '#7a6e73',
+        faint: '#a39aa0',
+        line: '#eae2e0',
+        slatedim: '#c2abb2',
+        champagne: '#c9a86a',
+        butter: '#f2e8d2',
+        blush: '#f4e3e2',
+        rose: '#d8a7ac',
+        sage: '#e8eee3',
+        sagedeep: '#7e9678',
+        wa: '#25D366'
+      },
+      fontFamily: {
+        display: ['Fraunces', 'Georgia', 'serif'],
+        sans: ['"DM Sans"', 'system-ui', 'sans-serif']
+      }
+    }
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..600,0..100&amp;family=DM+Sans:opsz,wght@9..40,400..600&amp;display=swap">
+<style>
+body{margin:0;background:#faf9f7;color:#2a2226;font-family:"DM Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8a4f5d;text-decoration:none}a:hover{color:#6e3b47;text-decoration:underline}
+.f-soft{font-family:Fraunces,Georgia,serif;font-variation-settings:"SOFT" 100,"opsz" 144;letter-spacing:-0.025em}
+.noscroll::-webkit-scrollbar{display:none}.noscroll{scrollbar-width:none}
+
+/* Same photo grade as the main page */
+.img-slot{position:relative;border-radius:12px;overflow:hidden;background:linear-gradient(160deg,#f1ebe6,#e9e0da)}
+.img-slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.72) sepia(.14) brightness(1.04) contrast(.94)}
+.img-slot::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(165deg,rgba(216,167,172,.28),rgba(242,232,210,.18) 55%,rgba(51,35,43,.30)),radial-gradient(120% 120% at 50% 40%,transparent 60%,rgba(51,35,43,.22));mix-blend-mode:soft-light}
+.img-slot::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:rgba(244,227,226,.10)}
+
+.chip{transition:all .15s}
+.chip[aria-pressed="true"]{background:#8a4f5d;color:#faf9f7;border-color:#8a4f5d}
+</style>
+</head>
+<body>
+
+<div class="min-h-screen bg-ivory text-ink antialiased overflow-x-clip" style="font-family:'DM Sans',system-ui,sans-serif">
+
+  <!-- header on night band -->
+  <section class="bg-night text-ivory">
+    <header class="flex items-center justify-between px-6 pt-6 max-w-3xl mx-auto">
+      <a href="index.html" class="f-soft text-[21px] font-semibold" style="color:#faf9f7;text-decoration:none">Blossom<span class="text-champagne">.</span></a>
+      <nav class="flex items-center gap-2">
+        <a href="index.html" class="inline-flex items-center min-h-[44px] px-4 rounded-full text-[13px] font-medium text-slatedim transition-all duration-150 hover:text-ivory" style="text-decoration:none">Home</a>
+        <a data-wa href="#" target="_blank" rel="noopener" class="inline-flex items-center min-h-[44px] px-4 rounded-full border text-[13px] font-medium text-slatedim transition-all duration-150 hover:text-ivory" style="border-color:#4d3a42;text-decoration:none">WhatsApp →</a>
+      </nav>
+    </header>
+
+    <div class="px-6 pt-12 pb-14 max-w-3xl mx-auto">
+      <p class="text-[12px] font-semibold uppercase text-champagne" style="letter-spacing:0.22em">Shop</p>
+      <h1 class="f-soft font-semibold mt-4 leading-[0.95] text-[clamp(2.8rem,12vw,4.6rem)]" style="color:#faf9f7">Everything<br><span class="italic font-light text-rose">in store.</span></h1>
+      <p class="mt-6 text-[15px] leading-relaxed text-slatedim max-w-sm">Tap any piece to ask about it on WhatsApp. Prices are indicative, message us for sizes and availability.</p>
+    </div>
+  </section>
+
+  <!-- filters -->
+  <div class="px-6 pt-8 max-w-3xl mx-auto">
+    <div id="filters" class="noscroll flex gap-2 overflow-x-auto pb-1"></div>
+  </div>
+
+  <!-- product grid -->
+  <main class="px-6 pt-6 pb-20 max-w-3xl mx-auto">
+    <div id="grid" class="grid grid-cols-2 sm:grid-cols-3 gap-x-4 gap-y-10"></div>
+    <p id="empty" class="hidden text-[14px] text-muted mt-6">Nothing in this category right now. Message us, new stock lands every week.</p>
+  </main>
+
+  <!-- footer -->
+  <section class="bg-night text-ivory">
+    <div class="border-t px-6 py-6" style="border-color:#4d3a42">
+      <div class="max-w-3xl mx-auto flex items-center justify-between text-[12.5px] text-slatedim">
+        <a href="index.html" class="f-soft text-[17px] font-semibold" style="color:#faf9f7;text-decoration:none">Blossom<span class="text-champagne">.</span></a>
+        <span class="flex items-center gap-5">
+          <a href="index.html" class="text-slatedim hover:text-ivory" style="text-decoration:none">Home</a>
+          <a href="https://instagram.com/blossom_vasai" target="_blank" rel="noopener" class="text-champagne hover:underline" style="text-decoration:none">@blossom_vasai</a>
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- floating WhatsApp -->
+  <a data-wa id="wa-fab" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-50 flex items-center justify-center w-14 h-14 rounded-full bg-wa text-white shadow-lg transition-all duration-150 hover:-translate-y-px hover:shadow-xl active:scale-[0.95]" style="color:#fff">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 14.1c-.2.7-1.3 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-2.9-1.3-4.8-4.2-5-4.4-.1-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .7.5.2.6.8 2 .9 2.2.1.2.1.4 0 .6-.1.2-.2.4-.4.6l-.5.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.1.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.3.7-.2.3.1 1.9.9 2.2 1 .3.2.5.3.6.4.1.2.1.7-.1 1.3Z"/></svg>
+  </a>
+
+</div>
+
+<script>
+/* ===== WhatsApp (same as the main page) ===== */
+const WHATSAPP_NUMBER = '918975783924';
+
+/* ===== The shop: add, edit or remove products here =====
+   img: path inside images/   price: number in rupees   cat: any category name */
+const PRODUCTS = [
+  { name: 'Rose "Et la vie" sweatshirt', price: 1099, cat: 'Winterwear', img: 'images/look-rose-sweat.jpg',   note: 'Dusty rose, relaxed fit' },
+  { name: 'Painted bow-girl crew',       price: 1199, cat: 'Winterwear', img: 'images/look-bow-graphic.jpg',  note: 'Black, hand-painted graphic' },
+  { name: 'Colour-block statement sweat',price: 1299, cat: 'Winterwear', img: 'images/look-colorblock.jpg',   note: 'Beaded detail, one size' },
+  { name: 'Everyday grey crew',          price: 999,  cat: 'Winterwear', img: 'images/look-grey-crew.jpg',    note: 'Soft fleece, S–XL' },
+  { name: 'Cream top-handle bag',        price: 1499, cat: 'Bags',       img: 'images/look-handbag.jpg',      note: 'Gold clasp, sling strap' },
+  { name: 'Pearl necklace',              price: 649,  cat: 'Jewellery',  img: 'images/cat-accessories.jpg',   note: 'Gift-boxed' },
+];
+/* ========================================================== */
+
+const fmt = n => '₹' + n.toLocaleString('en-IN');
+const waFor = p => 'https://wa.me/' + WHATSAPP_NUMBER +
+  '?text=' + encodeURIComponent('Hi Blossom! I saw "' + p.name + '" (' + fmt(p.price) + ') on your shop page. Is it available?');
+const waGeneric = 'https://wa.me/' + WHATSAPP_NUMBER +
+  '?text=' + encodeURIComponent('Hi Blossom! I was browsing your shop page and wanted to ask about…');
+document.querySelectorAll('a[data-wa]').forEach(a => { a.href = waGeneric; });
+
+const grid = document.getElementById('grid');
+const empty = document.getElementById('empty');
+const filters = document.getElementById('filters');
+const cats = ['All', ...new Set(PRODUCTS.map(p => p.cat))];
+let active = 'All';
+
+function renderFilters() {
+  filters.innerHTML = cats.map(c =>
+    `<button class="chip flex-none min-h-[40px] px-4 rounded-full border border-line bg-ivory text-[13px] font-medium text-muted" aria-pressed="${c === active}" data-cat="${c}">${c}</button>`
+  ).join('');
+}
+
+function renderGrid() {
+  const items = active === 'All' ? PRODUCTS : PRODUCTS.filter(p => p.cat === active);
+  empty.classList.toggle('hidden', items.length > 0);
+  grid.innerHTML = items.map((p, i) => `
+    <a href="${waFor(p)}" target="_blank" rel="noopener" class="group block" style="text-decoration:none;color:#2a2226">
+      <div class="img-slot w-full transition-transform duration-200 group-hover:-translate-y-1" style="aspect-ratio:3/4">
+        <img src="${p.img}" alt="${p.name}" loading="lazy">
+      </div>
+      <div class="flex items-baseline justify-between gap-3 mt-3 pt-2.5 border-t border-line">
+        <p class="f-soft text-[15.5px] font-semibold leading-snug">${p.name}</p>
+        <p class="f-soft italic text-[13px] text-faint">${String(i + 1).padStart(2, '0')}</p>
+      </div>
+      <p class="text-[12.5px] text-muted mt-1">${p.note}</p>
+      <p class="mt-2 text-[14px] font-semibold text-brand">${fmt(p.price)} <span class="font-medium text-[12.5px] text-faint">· ask on WhatsApp →</span></p>
+    </a>`).join('');
+}
+
+filters.addEventListener('click', e => {
+  const b = e.target.closest('[data-cat]');
+  if (!b) return;
+  active = b.dataset.cat;
+  renderFilters();
+  renderGrid();
+});
+
+renderFilters();
+renderGrid();
+</script>
+</body>
+</html>
